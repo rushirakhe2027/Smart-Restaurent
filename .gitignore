@@ -1,0 +1,7 @@
+# Arduino build files
+*.hex
+*.elf
+*.bin
+*.eep
+build/
+.vscode/
